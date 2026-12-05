@@ -1,6 +1,6 @@
 import { writable } from 'svelte/store';
-import { createBodies } from '$lib/bodies';
-import type { Body } from '$lib/bodies';
+import { createBodies } from '#lib/bodies.ts';
+import type { Body } from '#lib/bodies.ts';
 import { AU_TO_SIM } from './constants';
 
 export const coordinates = writable({ x: 0, y: 0, z: 1, mx: 0, my: 0 });

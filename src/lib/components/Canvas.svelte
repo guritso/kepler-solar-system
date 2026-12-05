@@ -11,10 +11,10 @@
 		showDwarf,
 		showComets,
 		showAsteroids
-	} from '$lib/stores';
-	import { updateBodies } from '$lib/simulation';
-	import type { Body } from '$lib/bodies';
-	import { drawTrail } from '$lib/trails';
+	} from '#lib/stores.ts';
+	import { updateBodies } from '#lib/simulation.ts';
+	import type { Body } from '#lib/bodies.ts';
+	import { drawTrail } from '#lib/trails.ts';
 
 	let canvas: HTMLCanvasElement;
 	let ctx: CanvasRenderingContext2D;

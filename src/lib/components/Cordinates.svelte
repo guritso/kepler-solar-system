@@ -1,5 +1,5 @@
 <script lang="ts">
-	import { coordinates } from '$lib/stores';
+	import { coordinates } from '#lib/stores.ts';
 </script>
 
 <div class="absolute top-2 left-2 md:top-auto md:left-auto md:bottom-2 md:right-2 text-gray-400 bg-black/50 p-2 rounded-lg text-xs text-right">

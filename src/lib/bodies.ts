@@ -2,7 +2,7 @@ import { keplerToCartesian } from './kepler';
 import type { OrbitalElements } from './kepler';
 import { computeOrbitPoints } from './trails';
 import { AU_TO_SIM, DAY_TO_SEC } from './constants';
-import bodiesCsv from '$lib/assets/bodies.csv?raw';
+import bodiesCsv from '#lib/assets/bodies.csv?raw';
 
 export interface Body {
 	name: string;

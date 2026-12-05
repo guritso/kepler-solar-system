@@ -1,5 +1,5 @@
 <script lang="ts">
-	import { selectedBody, bodies } from '$lib/stores';
+	import { selectedBody, bodies } from '#lib/stores.ts';
 
 	let x = $state(0);
 	let y = $state(0);

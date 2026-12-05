@@ -21,7 +21,7 @@
 		showDwarf,
 		showComets,
 		showAsteroids
-	} from '$lib/stores';
+	} from '#lib/stores.ts';
 
 	function togglePause() {
 		$timeScale = $timeScale === 0 ? 1 : 0;
